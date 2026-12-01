@@ -1,0 +1,29 @@
+# Python virtual environments & cache
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Large (>100MB GitHub limit) & superseded unused model files
+NABTA_Models/*.joblib
+Plant_disease_Api/best_plant_cnn22.keras
+
+# Kotlin / Gradle / Flutter / IDE generated artifacts
+.kotlin/
+.gradle/
+.idea/
+.vscode/
+*.iml
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

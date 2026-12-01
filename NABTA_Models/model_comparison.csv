@@ -1,0 +1,4 @@
+Model,Test Accuracy,Macro F1,Weighted F1,Training Time (seconds)
+CNN,93.33,90.67,93.26,
+SVM,66.76,63.11,67.49,129.52
+Random Forest,51.02,44.79,50.59,196.43
